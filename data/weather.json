@@ -17,20 +17,20 @@
     "feels_like": 30.66,
     "temp_min": 27.51,
     "temp_max": 27.51,
-    "pressure": 1012,
+    "pressure": 1013,
     "humidity": 78,
-    "sea_level": 1012,
+    "sea_level": 1013,
     "grnd_level": 1009
   },
   "visibility": 5000,
   "wind": {
-    "speed": 4.12,
-    "deg": 60
+    "speed": 3.09,
+    "deg": 50
   },
   "clouds": {
     "all": 40
   },
-  "dt": 1798227393,
+  "dt": 1798242285,
   "sys": {
     "type": 1,
     "id": 9215,
@@ -42,5 +42,5 @@
   "id": 1278647,
   "name": "Andaman and Nicobar Islands",
   "cod": 200,
-  "_last_updated_utc": "2026-12-25T19:36:33.687Z"
+  "_last_updated_utc": "2026-12-25T23:44:45.148Z"
 }
