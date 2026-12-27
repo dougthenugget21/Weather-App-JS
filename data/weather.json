@@ -5,37 +5,35 @@
   },
   "weather": [
     {
-      "id": 500,
-      "main": "Rain",
-      "description": "light rain",
-      "icon": "10n"
+      "id": 701,
+      "main": "Mist",
+      "description": "mist",
+      "icon": "50d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 27.43,
-    "feels_like": 30.48,
-    "temp_min": 27.43,
-    "temp_max": 27.43,
-    "pressure": 1012,
-    "humidity": 78,
-    "sea_level": 1012,
-    "grnd_level": 1009
+    "temp": 30.51,
+    "feels_like": 36.31,
+    "temp_min": 30.51,
+    "temp_max": 30.51,
+    "pressure": 1015,
+    "humidity": 70,
+    "sea_level": 1015,
+    "grnd_level": 1012
   },
-  "visibility": 10000,
+  "visibility": 5000,
   "wind": {
-    "speed": 6.5,
-    "deg": 73,
-    "gust": 9.25
-  },
-  "rain": {
-    "1h": 0.29
+    "speed": 5.14,
+    "deg": 70
   },
   "clouds": {
-    "all": 100
+    "all": 40
   },
-  "dt": 1798327563,
+  "dt": 1798346789,
   "sys": {
+    "type": 1,
+    "id": 9215,
     "country": "IN",
     "sunrise": 1798330010,
     "sunset": 1798371194
@@ -44,5 +42,5 @@
   "id": 1278647,
   "name": "Andaman and Nicobar Islands",
   "cod": 200,
-  "_last_updated_utc": "2026-12-26T23:26:03.682Z"
+  "_last_updated_utc": "2026-12-27T04:46:29.327Z"
 }
